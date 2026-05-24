@@ -21,7 +21,7 @@ const Footer = () => {
           <div className="footer-socials">
             <h3>Connect</h3>
             <div className="social-icons">
-              <a href="https://github.com/kavyasumavooka" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <a href="https://github.com/VookaKavyaSuma" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <Github size={24} />
               </a>
               <a href="https://linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">

@@ -61,7 +61,7 @@ const Navbar = () => {
             </a>
           ))}
           <div className="mobile-socials">
-            <a href="https://github.com/kavyasumavooka" target="_blank" rel="noopener noreferrer"><Github size={20} /></a>
+            <a href="https://github.com/VookaKavyaSuma" target="_blank" rel="noopener noreferrer"><Github size={20} /></a>
             <a href="https://linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer"><Linkedin size={20} /></a>
             <a href="mailto:vookakavyasuma4@gmail.com"><Mail size={20} /></a>
           </div>

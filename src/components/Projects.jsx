@@ -21,13 +21,12 @@ const projects = [
     title: "MediVault.AI",
     description: "Engineered a full-stack MERN application with 3 core modules and 2 user roles, secured using JWT-based authentication. Integrated RESTful APIs and constructed an interactive dashboard to visualize medical data using Chart.js.",
     tech: ["MongoDB", "Express.js", "React", "Node.js", "JWT", "Chart.js"],
-    github: "https://github.com/VookaKavyaSuma/MediVault.AI",
-    demo: "#"
+    github: "https://github.com/VookaKavyaSuma/MediVault.AI"
   },
   {
-    title: "Internship Success Portal",
-    description: "A full-stack MERN application for tracking internship applications and analyzing job descriptions. Built with a modular architecture ready for future AI integration.",
-    tech: ["MongoDB", "Express.js", "React", "Node.js", "Vite", "JWT"],
+    title: "Intern-Track",
+    description: "A full-stack MERN application for tracking internship applications. Integrated with an AI-driven module to automatically analyze job descriptions and streamline the tracking workflow.",
+    tech: ["MongoDB", "Express.js", "React", "Node.js", "Vite", "JWT", "LLM Integration"],
     github: "https://github.com/VookaKavyaSuma/intern-track",
     demo: "https://intern-track-frontend.vercel.app/"
   }

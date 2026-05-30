@@ -30,6 +30,7 @@ const achievements = [
   "Participated in 1 national-level and 4 college-level hackathons",
   "Attended the International Conference on Advances in Computational Intelligence and Informatics (ICACII)",
   "NPTEL – Programming in Java (Elite + Gold) 2025",
+  "J.P. Morgan Chase & Co. (Forage) – Software Engineering Virtual Experience",
   "MongoDB University – Getting Started with MongoDB Atlas 2026",
   "NPTEL – Fundamental Algorithms: Design and Analysis (Top 5%) 2026"
 ];

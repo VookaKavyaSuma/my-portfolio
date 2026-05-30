@@ -30,7 +30,6 @@ const Hero = () => {
         </div>
         <div className="hero-image-container">
           <div className="hero-shape"></div>
-          {/* Add a stylized initials graphic instead of a placeholder image */}
           <div className="hero-initials">
             <span className="gradient-text">KS</span>
           </div>

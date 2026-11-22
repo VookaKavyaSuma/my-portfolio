@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { FiMenu as Menu, FiX as X, FiGithub as Github, FiLinkedin as Linkedin, FiMail as Mail } from 'react-icons/fi';
 import './Navbar.css';
 
@@ -36,7 +36,7 @@ const Navbar = () => {
 
         <div className="social-links">
           <a href="https://github.com/VookaKavyaSuma" target="_blank" rel="noopener noreferrer"><Github size={20} /></a>
-          <a href="https://linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer"><Linkedin size={20} /></a>
+          <a href="https://www.linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer"><Linkedin size={20} /></a>
           <a href="mailto:vookakavyasuma4@gmail.com"><Mail size={20} /></a>
         </div>
 
@@ -62,7 +62,7 @@ const Navbar = () => {
           ))}
           <div className="mobile-socials">
             <a href="https://github.com/VookaKavyaSuma" target="_blank" rel="noopener noreferrer"><Github size={20} /></a>
-            <a href="https://linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer"><Linkedin size={20} /></a>
+            <a href="https://www.linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer"><Linkedin size={20} /></a>
             <a href="mailto:vookakavyasuma4@gmail.com"><Mail size={20} /></a>
           </div>
         </div>

@@ -1,4 +1,3 @@
-import React from 'react';
 import { FaGraduationCap as GraduationCap } from 'react-icons/fa';
 import { FiAward as Award } from 'react-icons/fi';
 import './Education.css';
@@ -8,7 +7,7 @@ const education = [
     degree: "Bachelor of Technology in Computer Science and Engineering",
     institution: "Anurag University, Hyderabad",
     duration: "2024 - 2028",
-    score: "CGPA: 9.48/10"
+    score: "CGPA: 9.58/10"
   },
   {
     degree: "Intermediate Education",
@@ -25,14 +24,41 @@ const education = [
 ];
 
 const achievements = [
-  "Technical Member, IEEE CS Chapter – Organized 2+ technical workshops and peer learning sessions for 75+ students (Sep 2025 – Present)",
-  "Secured 3rd place in Spark Ideathon (team event)",
-  "Participated in 1 national-level and 4 college-level hackathons",
-  "Attended the International Conference on Advances in Computational Intelligence and Informatics (ICACII)",
-  "NPTEL – Programming in Java (Elite + Gold) 2025",
-  "J.P. Morgan Chase & Co. (Forage) – Software Engineering Virtual Experience",
-  "MongoDB University – Getting Started with MongoDB Atlas 2026",
-  "NPTEL – Fundamental Algorithms: Design and Analysis (Top 5%) 2026"
+  (
+    <>
+      <strong>JPMorgan Chase & Co. – Code for Good 2026:</strong> Selected among the top 150 participants from 35,000+ applicants nationwide.
+    </>
+  ),
+  (
+    <>
+      <strong>JPMorgan Chase & Co. – Software Engineering Virtual Experience (Forage, 2026):</strong> Completed hands-on modules on Spring Boot REST controllers and Kafka transaction processing.
+    </>
+  ),
+  (
+    <>
+      <strong>NPTEL – Programming in Java:</strong> Elite + Gold Certification (2025).
+    </>
+  ),
+  (
+    <>
+      <strong>NPTEL – Fundamental Algorithms: Design and Analysis:</strong> Top 5% of candidates nationwide (2026).
+    </>
+  ),
+  (
+    <>
+      <strong>Vice President, APJ Abdul Kalam Hackers Academy:</strong> Anurag University CSE coding club, leading technical workshops and peer learning initiatives.
+    </>
+  ),
+  (
+    <>
+      <strong>Spark Ideathon:</strong> Secured 3rd place in team innovation challenge.
+    </>
+  ),
+  (
+    <>
+      <strong>MongoDB University:</strong> Getting Started with MongoDB Atlas (2026).
+    </>
+  )
 ];
 
 const Education = () => {
@@ -60,7 +86,7 @@ const Education = () => {
               ))}
             </div>
           </div>
-          
+
           <div>
             <h2 className="section-title align-left reveal">Achievements & Certifications</h2>
             <div className="achievements-list glass-panel reveal delay-2">

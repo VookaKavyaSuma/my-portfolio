@@ -1,4 +1,3 @@
-import React from 'react';
 import { ArrowRight, Download } from 'lucide-react';
 import './Hero.css';
 
@@ -10,11 +9,11 @@ const Hero = () => {
           <p className="hero-greeting">Hello, I'm</p>
           <h1 className="hero-name">Vooka Kavya Suma</h1>
           <h2 className="hero-title">
-            <span className="gradient-text">Software Engineer | CSE Undergraduate</span>
+            <span className="gradient-text">Incoming SEP Intern @ JPMorgan Chase & Co. | Full-Stack & AI Developer | CSE Undergrad at Anurag University</span>
           </h2>
           <p className="hero-description">
-            Computer Science undergraduate with experience in full-stack development,
-            RESTful APIs, and AI-driven applications using the MERN stack.
+            Computer Science undergraduate with experience in scalable full-stack development,
+            RESTful APIs, and practical AI systems using MERN stack and Spring Boot.
           </p>
           <div className="hero-buttons">
             <a href="#projects" className="btn btn-primary">

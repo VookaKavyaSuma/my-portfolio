@@ -1,31 +1,37 @@
 # Hi there, I'm Vooka Kavya Suma 👋
 
-### 💻 Full-Stack Developer | 🤖 AI Enthusiast | 🎓 CSE Undergrad at Anurag University
+### 💻 Incoming SEP Intern @ JPMorgan Chase & Co. | Full-Stack & AI Developer | CSE Undergrad at Anurag University
 
-I am a second-year B.Tech student in Computer Science and Engineering, passionate about building robust applications and exploring the frontiers of Artificial Intelligence. My interests span across the MERN stack, Generative AI, Large Language Models (LLMs), and Agentic AI frameworks. 
+I am a third-year B.Tech student in Computer Science and Engineering at Anurag University and an Incoming Software Engineer Program (SEP) Intern at JPMorgan Chase & Co. (2027 Cohort). I specialize in scalable full-stack applications (MERN stack, Java Spring Boot) and practical AI systems (LLMs, Vision APIs, Agentic AI workflows).
 
 ## 🚀 About Me
-- 🎓 Pursuing B.Tech in CSE at **Anurag University** (Class of 2028 | CGPA: 9.48).
-- 💡 Focused on software development, specifically full-stack engineering and AI integration.
-- 🔬 Deeply interested in researching Agentic AI frameworks for code generation and verification.
-- 🤝 Enthusiastic about hackathons, collaborative projects, and taking the initiative to drive team success.
-- 📫 How to reach me: **vookakavyasuma4@gmail.com** | **www.linkedin.com/in/kavyasumavooka**
+- 🎓 Third-year B.Tech CSE student at **Anurag University** (Class of 2028 | CGPA: 9.58).
+- 💼 **Incoming Software Engineer Program (SEP) Intern at JPMorgan Chase & Co. (2027 Cohort).**
+- 🏆 Selected among the **top 150 out of 35,000+ applicants** nationwide for **JPMorgan Chase & Co.'s Code for Good 2026** hackathon.
+- 💡 Focused on building scalable full-stack applications (MERN stack, Java Spring Boot) and practical AI systems (LLMs, Vision APIs, Agentic AI workflows).
+- 👥 Vice President of **APJ Abdul Kalam Hackers Academy** (Anurag University CSE coding club).
+- 📫 How to reach me: **vookakavyasuma4@gmail.com** | [LinkedIn](https://www.linkedin.com/in/kavyasumavooka) | [GitHub](https://github.com/VookaKavyaSuma)
 
 ## 🛠️ Tech Stack & Skills
 - **Languages:** Java, Python, C, JavaScript
-- **Web Technologies:** React.js, Node.js, Express.js, HTML, CSS
-- **Databases:** MongoDB, SQL
-- **Concepts:** Data Structures & Algorithms, Agentic AI, Generative AI, OOPS
+- **Frontend:** React.js, Tailwind CSS, Bootstrap, HTML5, CSS3
+- **Backend:** Node.js, Express.js, Java Spring Boot, RESTful APIs
+- **Databases & ORM:** PostgreSQL, MongoDB, MySQL, TiDB, Prisma ORM
+- **AI & ML:** Google Gemini API (Text & Vision), Generative AI, LLMs, Prompt Engineering, Agentic AI
+- **Tools & DevOps:** Docker, Git, GitHub, Postman, Vercel, Render
+- **Core CS:** Data Structures & Algorithms, OOP, Operating Systems
 
 ## 📂 Featured Projects
-* **MediVault.AI** * A full-stack application built on the MERN stack designed for secure and efficient medical data management.
-* **Campus AI Hub** * An AI-powered platform leveraging Generative AI models to assist students and improve the overall campus experience. Developed during a hackathon.
-* **Krishi Sakhi** * A collaborative agricultural solution platform designed to support farming practices, built with a team of six developers.
-* **MarketMind AI** * An innovative project focused on generating customized, multi-platform marketing pitches to effectively sell and position products.
+* **OM — Our Mentor** *(JPMorgan Chase Code for Good 2026)* — An AI-guided digital mentorship platform built for the Barabari Collective NGO during JPMorgan Chase's Code for Good 2026 hackathon, enabling structured mentor-mentee collaboration and AI-assisted guidance.
+* **Smart Kirana — Store Management System** — A retail store management Progressive Web App (PWA) featuring automated wholesale bill OCR extraction using the Gemini Vision API and fast inventory lookup with PostgreSQL `pg_trgm` fuzzy search. [GitHub](https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-)
+* **DoseBuddy** — A full-stack AI medication adherence and prescription reminder application with secure JWT authentication and AI-powered prescription assistance. [GitHub](https://github.com/VookaKavyaSuma/DoseBuddy) | [Live Demo](https://dose-buddy-frontend.vercel.app)
+* **Campus AI Hub** — An AI-powered campus assistant leveraging vector embeddings and Generative AI to help students quickly retrieve academic and campus information. [GitHub](https://github.com/VookaKavyaSuma/Campus-AI-Hub)
 
 ## 🏆 Honors & Certifications
-- **NPTEL – Programming in Java:** Elite + Gold Certification.
-- **NPTEL – Fundamental Algorithms:** Placed in the top 5% of candidates.
+- **JPMorgan Chase & Co. – Code for Good 2026:** Selected among the top 150 participants from 35,000+ applicants nationwide.
+- **JPMorgan Chase & Co. – Software Engineering Virtual Experience (Forage, 2026):** Completed hands-on modules on Spring Boot REST controllers and Kafka transaction processing.
+- **NPTEL – Programming in Java:** Elite + Gold Certification (2025).
+- **NPTEL – Fundamental Algorithms: Design and Analysis:** Top 5% of candidates nationwide (2026).
 
 ---
 ⭐️ *Feel free to explore my repositories and reach out if you'd like to collaborate!*

@@ -1,4 +1,3 @@
-import React from 'react';
 import { FiGithub as Github, FiLinkedin as Linkedin, FiMail as Mail, FiCode as Code } from 'react-icons/fi';
 import './Footer.css';
 
@@ -10,7 +9,7 @@ const Footer = () => {
           <div className="footer-info">
             <h2 className="footer-logo gradient-text">Kavya Suma Vooka</h2>
             <p className="footer-desc">
-              Software Engineering Intern specializing in full-stack web development and AI-driven applications.
+              Incoming SEP Intern @ JPMorgan Chase & Co. | Full-Stack & AI Developer
             </p>
           </div>
           <div className="footer-contact">
@@ -24,7 +23,7 @@ const Footer = () => {
               <a href="https://github.com/VookaKavyaSuma" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <Github size={24} />
               </a>
-              <a href="https://linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <a href="https://www.linkedin.com/in/kavyasumavooka" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <Linkedin size={24} />
               </a>
               <a href="https://leetcode.com/u/kavyasumavooka/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">

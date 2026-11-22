@@ -1,34 +1,30 @@
-import React from 'react';
 import { FiGithub as Github, FiExternalLink as ExternalLink } from 'react-icons/fi';
 import './Projects.css';
 
 const projects = [
   {
-    title: "MarketMind AI",
-    description: "Built a Generative AI platform for marketing automation to generate multi-platform marketing campaigns and personalized outreach content. Designed AI-powered lead scoring and market analysis, improving targeting efficiency by 40%.",
-    tech: ["FastAPI", "React", "JavaScript", "Gemini API", "IBM AI", "Groq", "Hugging Face"],
-    github: "https://github.com/CodifyWithShravan/MarketMind",
-    demo: "https://marketmind-black.vercel.app/"
+    title: "OM — Our Mentor",
+    description: "An AI-guided digital mentorship platform built for the Barabari Collective NGO during JPMorgan Chase's Code for Good 2026 hackathon, enabling structured mentor-mentee collaboration and AI-assisted guidance.",
+    tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Google Gemini API", "JWT", "Tailwind CSS"]
+  },
+  {
+    title: "Smart Kirana — Store Management System",
+    description: "A retail store management Progressive Web App (PWA) featuring automated wholesale bill OCR extraction using the Gemini Vision API and fast inventory lookup with PostgreSQL pg_trgm fuzzy search.",
+    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Google Gemini Vision API"],
+    github: "https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-"
+  },
+  {
+    title: "DoseBuddy",
+    description: "A full-stack AI medication adherence and prescription reminder application with secure JWT authentication and AI-powered prescription assistance.",
+    tech: ["Java Spring Boot", "React (Vite)", "TiDB", "JWT", "Google Gemini API"],
+    github: "https://github.com/VookaKavyaSuma/DoseBuddy",
+    demo: "https://dose-buddy-frontend.vercel.app"
   },
   {
     title: "Campus AI Hub",
-    description: "Created a React + Python platform with 4+ functional sections integrating Generative AI models and LLMs. Engineered RESTful APIs connecting frontend components with AI-powered backend services.",
-    tech: ["React", "JavaScript", "Python", "Generative AI", "LLMs"],
-    github: "https://github.com/VookaKavyaSuma/Campus-AI-Hub",
-    demo: "https://unimind-woad.vercel.app/"
-  },
-  {
-    title: "MediVault.AI",
-    description: "Engineered a full-stack MERN application with 3 core modules and 2 user roles, secured using JWT-based authentication. Integrated RESTful APIs and constructed an interactive dashboard to visualize medical data using Chart.js.",
-    tech: ["MongoDB", "Express.js", "React", "Node.js", "JWT", "Chart.js"],
-    github: "https://github.com/VookaKavyaSuma/MediVault.AI"
-  },
-  {
-    title: "Intern-Track",
-    description: "A full-stack MERN application for tracking internship applications. Integrated with an AI-driven module to automatically analyze job descriptions and streamline the tracking workflow.",
-    tech: ["MongoDB", "Express.js", "React", "Node.js", "Vite", "JWT", "LLM Integration"],
-    github: "https://github.com/VookaKavyaSuma/intern-track",
-    demo: "https://intern-track-frontend.vercel.app/"
+    description: "An AI-powered campus assistant leveraging vector embeddings and Generative AI to help students quickly retrieve academic and campus information.",
+    tech: ["Python", "Vector Embeddings", "Google Gemini API"],
+    github: "https://github.com/VookaKavyaSuma/Campus-AI-Hub"
   }
 ];
 
@@ -49,16 +45,20 @@ const Projects = () => {
                   ))}
                 </div>
               </div>
-              <div className="project-links">
-                <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
-                  <Github size={18} /> GitHub
-                </a>
-                {project.demo && (
-                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
-                    <ExternalLink size={18} /> Live Demo
-                  </a>
-                )}
-              </div>
+              {(project.github || project.demo) && (
+                <div className="project-links">
+                  {project.github && (
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn-outline">
+                      <Github size={18} /> GitHub
+                    </a>
+                  )}
+                  {project.demo && (
+                    <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                      <ExternalLink size={18} /> Live Demo
+                    </a>
+                  )}
+                </div>
+              )}
             </div>
           ))}
         </div>

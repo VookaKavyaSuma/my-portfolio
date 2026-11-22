@@ -1,4 +1,3 @@
-import { useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -9,32 +8,8 @@ import Footer from './components/Footer';
 import './App.css';
 
 function App() {
-  useEffect(() => {
-    const observerOptions = {
-      root: null,
-      rootMargin: '0px',
-      threshold: 0.15,
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('active');
-        }
-      });
-    }, observerOptions);
-
-    const revealElements = document.querySelectorAll('.reveal');
-    revealElements.forEach((el) => observer.observe(el));
-
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <>
-      <div className="bg-blob blob-1"></div>
-      <div className="bg-blob blob-2"></div>
-      
+    <div className="app-layout">
       <Navbar />
       <main>
         <Hero />
@@ -44,7 +19,7 @@ function App() {
         <Education />
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
 

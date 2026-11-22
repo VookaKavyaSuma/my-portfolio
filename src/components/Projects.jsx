@@ -11,20 +11,21 @@ const projects = [
     title: "Smart Kirana — Store Management System",
     description: "A retail store management Progressive Web App (PWA) featuring automated wholesale bill OCR extraction using the Gemini Vision API and fast inventory lookup with PostgreSQL pg_trgm fuzzy search.",
     tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Google Gemini Vision API"],
-    github: "https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-"
+    github: "https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-",
+    demo: "https://smart-kirana-general-store-manageme.vercel.app/"
   },
   {
     title: "DoseBuddy",
     description: "A full-stack AI medication adherence and prescription reminder application with secure JWT authentication and AI-powered prescription assistance.",
     tech: ["Java Spring Boot", "React (Vite)", "TiDB", "JWT", "Google Gemini API"],
     github: "https://github.com/VookaKavyaSuma/DoseBuddy",
-    demo: "https://dose-buddy-frontend.vercel.app"
+    demo: "https://dose-buddy.vercel.app/"
   },
   {
     title: "Campus AI Hub",
     description: "An AI-powered campus assistant leveraging vector embeddings and Generative AI to help students quickly retrieve academic and campus information.",
     tech: ["Python", "Vector Embeddings", "Google Gemini API"],
-    github: "https://github.com/VookaKavyaSuma/Campus-AI-Hub"
+    github: "https://github.com/CodifyWithShravan/Campus-AI-Hub"
   }
 ];
 

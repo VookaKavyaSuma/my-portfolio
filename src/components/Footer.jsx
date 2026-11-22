@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="container">
         <div className="footer-content">
           <div className="footer-info">
-            <h2 className="footer-logo gradient-text">Kavya Suma Vooka</h2>
+            <h2 className="footer-logo gradient-text">Vooka Kavya Suma</h2>
             <p className="footer-desc">
               Incoming SEP Intern @ JPMorgan Chase & Co. | Full-Stack & AI Developer
             </p>

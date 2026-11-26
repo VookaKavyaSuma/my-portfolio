@@ -102,9 +102,9 @@ const projects = [
   }
 ];
 
-const customEase = [0.22, 1, 0.36, 1];
+const slowSmoothEase = [0.16, 1, 0.3, 1];
 
-const ProjectCard = ({ project, onClick }) => {
+const ProjectCard = ({ project, index = 0, onClick }) => {
   return (
     <motion.div
       className="project-compact-card glass-panel"
@@ -118,11 +118,19 @@ const ProjectCard = ({ project, onClick }) => {
         }
       }}
       aria-label={`View details for ${project.title}`}
-      initial={{ opacity: 0, y: 32 }}
+      initial={{ opacity: 0, y: 55 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.15 }}
-      transition={{ duration: 0.6, ease: customEase }}
-      whileHover={{ y: -6, scale: 1.02 }}
+      viewport={{ once: true, amount: 0.12 }}
+      transition={{
+        duration: 1.35,
+        delay: (index % 2) * 0.16,
+        ease: slowSmoothEase
+      }}
+      whileHover={{
+        y: -6,
+        scale: 1.02,
+        transition: { duration: 0.45, ease: slowSmoothEase }
+      }}
     >
       {/* 1. Card Image / Stylized Visual Banner */}
       <div className="card-banner-compact" style={{ background: project.gradient }}>
@@ -180,32 +188,62 @@ const Projects = () => {
   return (
     <section id="projects" className="section">
       <div className="container">
-        {/* Section Header */}
-        <div className="section-header">
-          <span className="section-badge">Selected Work</span>
-          <h2 className="section-title">Featured Projects</h2>
-          <p className="section-subtitle">
+        {/* Section Header with Smooth & Slow Slide Animations */}
+        <motion.div
+          className="section-header"
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 1.3, ease: slowSmoothEase }}
+        >
+          <motion.span
+            className="section-badge"
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1.1, ease: slowSmoothEase }}
+          >
+            Selected Work
+          </motion.span>
+          <motion.h2
+            className="section-title"
+            initial={{ opacity: 0, y: 35 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1.3, delay: 0.12, ease: slowSmoothEase }}
+          >
+            Featured Projects
+          </motion.h2>
+          <motion.p
+            className="section-subtitle"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1.4, delay: 0.24, ease: slowSmoothEase }}
+          >
             Enterprise hackathon builds, production web applications, and generative AI platforms. Click any card to view architecture, full stack, and repository links.
-          </p>
-        </div>
+          </motion.p>
+        </motion.div>
 
         {/* 1. Staggered Two-Column Zig-Zag Grid (Desktop) */}
         <div className="staggered-desktop-grid">
           <div className="staggered-col left-col">
-            {leftColumnProjects.map((project) => (
+            {leftColumnProjects.map((project, idx) => (
               <ProjectCard
                 key={project.id}
                 project={project}
+                index={idx * 2}
                 onClick={() => setSelectedProject(project)}
               />
             ))}
           </div>
 
           <div className="staggered-col right-col">
-            {rightColumnProjects.map((project) => (
+            {rightColumnProjects.map((project, idx) => (
               <ProjectCard
                 key={project.id}
                 project={project}
+                index={idx * 2 + 1}
                 onClick={() => setSelectedProject(project)}
               />
             ))}
@@ -214,36 +252,46 @@ const Projects = () => {
 
         {/* Mobile Viewport: Cleanly Stacked Single Column */}
         <div className="staggered-mobile-stack">
-          {projects.map((project) => (
+          {projects.map((project, idx) => (
             <ProjectCard
               key={project.id}
               project={project}
+              index={idx}
               onClick={() => setSelectedProject(project)}
             />
           ))}
         </div>
 
         {/* 4. Bottom Call-to-Action (More Projects) */}
-        <div className="more-projects-cta">
+        <motion.div
+          className="more-projects-cta"
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 1.3, ease: slowSmoothEase }}
+        >
           <motion.a
             href="https://github.com/VookaKavyaSuma?tab=repositories"
             target="_blank"
             rel="noopener noreferrer"
             className="more-projects-btn"
-            whileHover={{ scale: 1.03, y: -2 }}
+            whileHover={{
+              scale: 1.03,
+              y: -3,
+              transition: { duration: 0.4, ease: slowSmoothEase }
+            }}
             whileTap={{ scale: 0.98 }}
-            transition={{ duration: 0.25, ease: customEase }}
           >
             <span>Click here for more projects</span>
             <motion.span
               className="animated-arrow"
-              animate={{ x: [0, 5, 0] }}
-              transition={{ repeat: Infinity, duration: 1.8, ease: "easeInOut" }}
+              animate={{ x: [0, 6, 0] }}
+              transition={{ repeat: Infinity, duration: 2.2, ease: "easeInOut" }}
             >
               →
             </motion.span>
           </motion.a>
-        </div>
+        </motion.div>
       </div>
 
       {/* 3. Smooth Click-to-Expand Detail Modal (Pop-Up with AnimatePresence) */}
@@ -260,14 +308,14 @@ const Projects = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.25, ease: customEase }}
+            transition={{ duration: 0.35, ease: slowSmoothEase }}
           >
             <motion.div
               className="modal-dialog glass-panel"
-              initial={{ opacity: 0, scale: 0.94, y: 20 }}
+              initial={{ opacity: 0, scale: 0.92, y: 28 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.94, y: 16 }}
-              transition={{ duration: 0.32, ease: customEase }}
+              exit={{ opacity: 0, scale: 0.94, y: 20 }}
+              transition={{ duration: 0.45, ease: slowSmoothEase }}
             >
               {/* Modal Header Bar */}
               <div className="modal-header-bar">

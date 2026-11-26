@@ -12,6 +12,14 @@ const projects = [
     note: "Built for Barabari Collective NGO"
   },
   {
+    title: "AI-Powered Criminal Network Analysis System",
+    badge: "Smart India Hackathon 2026",
+    badgeType: "featured",
+    description: "An intelligence platform for law enforcement analysts that extracts entities via NLP (spaCy & Llama 3.3), constructs a Neo4j knowledge graph with graph analytics (centrality, community detection, link prediction), and renders an interactive Cytoscape.js dashboard secured with SHA-256 audit trails.",
+    tech: ["Python", "FastAPI", "Neo4j", "PostgreSQL", "MongoDB", "React", "Cytoscape.js", "spaCy", "Groq API"],
+    github: "https://github.com/VookaKavyaSuma/AI-Criminal-Network-Analysis-System"
+  },
+  {
     title: "TransitOps — Smart Transport Operations Platform",
     badge: "Enterprise Fleet & Operations",
     badgeType: "primary",

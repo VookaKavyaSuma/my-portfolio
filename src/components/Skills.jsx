@@ -20,7 +20,7 @@ const skillsData = [
   {
     category: "Databases & ORM",
     icon: <Database size={18} />,
-    items: ["PostgreSQL", "MongoDB", "MySQL", "TiDB", "Prisma ORM"]
+    items: ["PostgreSQL", "MongoDB", "MySQL", "TiDB", "Neo4j", "Prisma ORM"]
   },
   {
     category: "AI & ML",

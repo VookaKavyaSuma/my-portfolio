@@ -19,6 +19,33 @@ const projects = [
     note: "Built for the Barabari Collective NGO during JPMorgan Chase Code for Good 2026 Hackathon"
   },
   {
+    id: "dosebuddy",
+    title: "DoseBuddy",
+    badge: "Healthcare & AI System",
+    badgeType: "success",
+    icon: <HeartPulse size={22} />,
+    subtitle: "AI Medication Adherence & Reminders",
+    gradient: "linear-gradient(135deg, rgba(2, 132, 199, 0.38) 0%, rgba(56, 189, 248, 0.22) 50%, rgba(15, 23, 42, 0.95) 100%)",
+    accentColor: "#38bdf8",
+    description: "A full-stack AI medication adherence and prescription reminder application with secure JWT authentication and AI-powered prescription assistance converting prescription photos into schedule reminders.",
+    tech: ["Java Spring Boot", "React (Vite)", "TiDB", "JWT", "Google Gemini API"],
+    github: "https://github.com/VookaKavyaSuma/DoseBuddy",
+    demo: "https://dose-buddy-frontend.vercel.app"
+  },
+  {
+    id: "smart-kirana",
+    title: "Smart Kirana — Store Management System",
+    badge: "PWA & Full-Stack System",
+    badgeType: "primary",
+    icon: <ShoppingCart size={22} />,
+    subtitle: "Automated Bill OCR & Store Management",
+    gradient: "linear-gradient(135deg, rgba(13, 148, 136, 0.38) 0%, rgba(20, 184, 166, 0.22) 50%, rgba(15, 23, 42, 0.95) 100%)",
+    accentColor: "#2dd4bf",
+    description: "A retail store management Progressive Web App (PWA) featuring automated wholesale bill OCR extraction using the Gemini Vision API and fast inventory lookup with PostgreSQL pg_trgm fuzzy search.",
+    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Google Gemini Vision API", "PWA"],
+    github: "https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-"
+  },
+  {
     id: "criminal-network-analysis",
     title: "AI-Powered Criminal Network Analysis System",
     badge: "Smart India Hackathon 2026",
@@ -45,33 +72,6 @@ const projects = [
     tech: ["Java 21", "Spring Boot 3", "Spring Security 6", "React 18", "MySQL 8", "Hibernate JPA", "JWT", "RESTful APIs"],
     github: "https://github.com/CodifyWithShravan/TransitOps-Smart-Transport-Operations-Platform",
     note: "Enterprise-grade Spring Boot 3 & React 18 operational platform"
-  },
-  {
-    id: "smart-kirana",
-    title: "Smart Kirana — Store Management System",
-    badge: "PWA & Full-Stack System",
-    badgeType: "primary",
-    icon: <ShoppingCart size={22} />,
-    subtitle: "Automated Bill OCR & Store Management",
-    gradient: "linear-gradient(135deg, rgba(13, 148, 136, 0.38) 0%, rgba(20, 184, 166, 0.22) 50%, rgba(15, 23, 42, 0.95) 100%)",
-    accentColor: "#2dd4bf",
-    description: "A retail store management Progressive Web App (PWA) featuring automated wholesale bill OCR extraction using the Gemini Vision API and fast inventory lookup with PostgreSQL pg_trgm fuzzy search.",
-    tech: ["React.js", "Node.js", "Express.js", "PostgreSQL", "Prisma ORM", "Google Gemini Vision API", "PWA"],
-    github: "https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-"
-  },
-  {
-    id: "dosebuddy",
-    title: "DoseBuddy",
-    badge: "Healthcare & AI System",
-    badgeType: "success",
-    icon: <HeartPulse size={22} />,
-    subtitle: "AI Medication Adherence & Reminders",
-    gradient: "linear-gradient(135deg, rgba(2, 132, 199, 0.38) 0%, rgba(56, 189, 248, 0.22) 50%, rgba(15, 23, 42, 0.95) 100%)",
-    accentColor: "#38bdf8",
-    description: "A full-stack AI medication adherence and prescription reminder application with secure JWT authentication and AI-powered prescription assistance converting prescription photos into schedule reminders.",
-    tech: ["Java Spring Boot", "React (Vite)", "TiDB", "JWT", "Google Gemini API"],
-    github: "https://github.com/VookaKavyaSuma/DoseBuddy",
-    demo: "https://dose-buddy-frontend.vercel.app"
   },
   {
     id: "intern-track",
@@ -104,10 +104,11 @@ const projects = [
 
 const slowSmoothEase = [0.16, 1, 0.3, 1];
 
-const ProjectCard = ({ project, index = 0, onClick }) => {
+const ProjectCard = ({ project, direction = "left", onClick }) => {
+  const isLeft = direction === "left";
   return (
     <motion.div
-      className="project-compact-card glass-panel"
+      className={`project-compact-card glass-panel ${isLeft ? 'card-outer-left' : 'card-outer-right'}`}
       onClick={onClick}
       role="button"
       tabIndex={0}
@@ -118,18 +119,17 @@ const ProjectCard = ({ project, index = 0, onClick }) => {
         }
       }}
       aria-label={`View details for ${project.title}`}
-      initial={{ opacity: 0, y: 55 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
+      initial={{ opacity: 0, x: isLeft ? -70 : 70 }}
+      whileInView={{ opacity: 1, x: 0 }}
+      viewport={{ once: false, amount: 0.25 }}
       transition={{
-        duration: 1.35,
-        delay: (index % 2) * 0.16,
+        duration: 1.15,
         ease: slowSmoothEase
       }}
       whileHover={{
         y: -6,
         scale: 1.02,
-        transition: { duration: 0.45, ease: slowSmoothEase }
+        transition: { duration: 0.35, ease: slowSmoothEase }
       }}
     >
       {/* 1. Card Image / Stylized Visual Banner */}
@@ -186,40 +186,40 @@ const Projects = () => {
   const rightColumnProjects = projects.filter((_, idx) => idx % 2 !== 0);
 
   return (
-    <section id="projects" className="section">
+    <section id="projects" className="section projects-section overflow-x-hidden">
       <div className="container">
         {/* Section Header with Smooth & Slow Slide Animations */}
         <motion.div
           className="section-header"
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 1.3, ease: slowSmoothEase }}
+          viewport={{ once: false, amount: 0.25 }}
+          transition={{ duration: 1.2, ease: slowSmoothEase }}
         >
           <motion.span
             className="section-badge"
-            initial={{ opacity: 0, y: 25 }}
+            initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.1, ease: slowSmoothEase }}
+            viewport={{ once: false }}
+            transition={{ duration: 1.0, ease: slowSmoothEase }}
           >
             Selected Work
           </motion.span>
           <motion.h2
             className="section-title"
-            initial={{ opacity: 0, y: 35 }}
+            initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.3, delay: 0.12, ease: slowSmoothEase }}
+            viewport={{ once: false }}
+            transition={{ duration: 1.15, delay: 0.1, ease: slowSmoothEase }}
           >
             Featured Projects
           </motion.h2>
           <motion.p
             className="section-subtitle"
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.4, delay: 0.24, ease: slowSmoothEase }}
+            viewport={{ once: false }}
+            transition={{ duration: 1.25, delay: 0.2, ease: slowSmoothEase }}
           >
             Enterprise hackathon builds, production web applications, and generative AI platforms. Click any card to view architecture, full stack, and repository links.
           </motion.p>
@@ -228,22 +228,22 @@ const Projects = () => {
         {/* 1. Staggered Two-Column Zig-Zag Grid (Desktop) */}
         <div className="staggered-desktop-grid">
           <div className="staggered-col left-col">
-            {leftColumnProjects.map((project, idx) => (
+            {leftColumnProjects.map((project) => (
               <ProjectCard
                 key={project.id}
                 project={project}
-                index={idx * 2}
+                direction="left"
                 onClick={() => setSelectedProject(project)}
               />
             ))}
           </div>
 
           <div className="staggered-col right-col">
-            {rightColumnProjects.map((project, idx) => (
+            {rightColumnProjects.map((project) => (
               <ProjectCard
                 key={project.id}
                 project={project}
-                index={idx * 2 + 1}
+                direction="right"
                 onClick={() => setSelectedProject(project)}
               />
             ))}
@@ -256,7 +256,7 @@ const Projects = () => {
             <ProjectCard
               key={project.id}
               project={project}
-              index={idx}
+              direction={idx % 2 === 0 ? "left" : "right"}
               onClick={() => setSelectedProject(project)}
             />
           ))}
@@ -265,10 +265,10 @@ const Projects = () => {
         {/* 4. Bottom Call-to-Action (More Projects) */}
         <motion.div
           className="more-projects-cta"
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.25 }}
-          transition={{ duration: 1.3, ease: slowSmoothEase }}
+          viewport={{ once: false, amount: 0.25 }}
+          transition={{ duration: 1.2, ease: slowSmoothEase }}
         >
           <motion.a
             href="https://github.com/VookaKavyaSuma?tab=repositories"
@@ -278,7 +278,7 @@ const Projects = () => {
             whileHover={{
               scale: 1.03,
               y: -3,
-              transition: { duration: 0.4, ease: slowSmoothEase }
+              transition: { duration: 0.35, ease: slowSmoothEase }
             }}
             whileTap={{ scale: 0.98 }}
           >
@@ -308,14 +308,14 @@ const Projects = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.35, ease: slowSmoothEase }}
+            transition={{ duration: 0.3, ease: slowSmoothEase }}
           >
             <motion.div
               className="modal-dialog glass-panel"
               initial={{ opacity: 0, scale: 0.92, y: 28 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.94, y: 20 }}
-              transition={{ duration: 0.45, ease: slowSmoothEase }}
+              transition={{ duration: 0.4, ease: slowSmoothEase }}
             >
               {/* Modal Header Bar */}
               <div className="modal-header-bar">

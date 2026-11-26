@@ -1,14 +1,22 @@
 /* ==========================================================================
    Projects Section Styling
-   ~70% Scaled Compact Cards, Staggered 2-Column Zig-Zag Grid & Framer Motion
+   ~70% Scaled Compact Cards, Staggered 2-Column Outer-Edge Grid & Framer Motion
    ========================================================================== */
 
-/* 1. Staggered Two-Column Zig-Zag Grid (Desktop) */
+/* Section Wrapper with Overflow-X Hidden (Prevents Horizontal Scrollbars) */
+.projects-section,
+#projects {
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* 1. Staggered Two-Column Outer-Edge Grid (Desktop) */
 .staggered-desktop-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 3.25rem 2.5rem;
-  max-width: 840px;
+  gap: 3.5rem 3rem;
+  width: 100%;
+  max-width: 1080px;
   margin: 0 auto;
   align-items: start;
 }
@@ -16,13 +24,36 @@
 .staggered-col {
   display: flex;
   flex-direction: column;
-  gap: 3rem;
-  align-items: center;
+  gap: 3.5rem;
+  width: 100%;
 }
 
-/* Staggered downward offset on right column (md:mt-20 visual offset) */
+/* Outer-Edge Alignment (Desktop) */
+/* Left Column: Cards settle toward outer left edge with slight outer padding */
+.staggered-col.left-col {
+  align-items: flex-start;
+  padding-left: 0.5rem;
+}
+
+.staggered-col.left-col .project-compact-card,
+.card-outer-left {
+  margin-right: auto;
+  margin-left: 0;
+  justify-self: start;
+}
+
+/* Right Column: Cards settle toward outer right edge with staggered vertical downward offset (md:mt-20) */
 .staggered-col.right-col {
+  align-items: flex-end;
+  padding-right: 0.5rem;
   margin-top: 5rem;
+}
+
+.staggered-col.right-col .project-compact-card,
+.card-outer-right {
+  margin-left: auto;
+  margin-right: 0;
+  justify-self: end;
 }
 
 /* Mobile Viewport Stack (Hidden on Desktop) */
@@ -463,6 +494,15 @@
     align-items: center;
     max-width: 360px;
     margin: 0 auto;
+    width: 100%;
+  }
+
+  .staggered-mobile-stack .project-compact-card,
+  .staggered-mobile-stack .card-outer-left,
+  .staggered-mobile-stack .card-outer-right {
+    margin-left: auto;
+    margin-right: auto;
+    justify-self: center;
   }
 
   .more-projects-cta {

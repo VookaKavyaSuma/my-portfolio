@@ -45,6 +45,15 @@ const projects = [
     demo: "https://dose-buddy-frontend.vercel.app"
   },
   {
+    title: "Internship Success Portal",
+    badge: "MERN Application Tracking",
+    badgeType: "primary",
+    description: "A full-stack MERN application for tracking internship applications and analyzing job descriptions, built with a modular architecture, JWT authentication, and AI-ready description analysis.",
+    tech: ["MongoDB", "Express.js", "React 18", "Node.js", "Tailwind CSS", "JWT", "RESTful APIs"],
+    github: "https://github.com/VookaKavyaSuma/intern-track",
+    demo: "https://intern-track-frontend.vercel.app/"
+  },
+  {
     title: "Campus AI Hub",
     badge: "Generative AI Assistant",
     badgeType: "accent",

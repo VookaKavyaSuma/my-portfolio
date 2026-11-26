@@ -1,6 +1,9 @@
+import { motion } from 'framer-motion';
 import { FaGraduationCap as GraduationCap } from 'react-icons/fa';
 import { FiAward as Award, FiCheckCircle as CheckCircle } from 'react-icons/fi';
 import './Education.css';
+
+const slowSmoothEase = [0.16, 1, 0.3, 1];
 
 const education = [
   {
@@ -66,19 +69,54 @@ const achievements = [
 
 const Education = () => {
   return (
-    <section id="education" className="section">
+    <section id="education" className="section overflow-x-hidden">
       <div className="container">
-        <div className="section-header">
-          <span className="section-badge">Credentials & Academics</span>
-          <h2 className="section-title">Education & Achievements</h2>
-          <p className="section-subtitle">
+        {/* Section Header */}
+        <motion.div
+          className="section-header"
+          initial={{ opacity: 0, y: 35 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: false, amount: 0.25 }}
+          transition={{ duration: 1.2, ease: slowSmoothEase }}
+        >
+          <motion.span
+            className="section-badge"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false }}
+            transition={{ duration: 1.0, ease: slowSmoothEase }}
+          >
+            Credentials & Academics
+          </motion.span>
+          <motion.h2
+            className="section-title"
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false }}
+            transition={{ duration: 1.15, delay: 0.1, ease: slowSmoothEase }}
+          >
+            Education & Achievements
+          </motion.h2>
+          <motion.p
+            className="section-subtitle"
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: false }}
+            transition={{ duration: 1.25, delay: 0.2, ease: slowSmoothEase }}
+          >
             Academic foundation, prestigious corporate hackathons, and certified milestones.
-          </p>
-        </div>
+          </motion.p>
+        </motion.div>
 
         <div className="education-grid">
-          {/* Education Column */}
-          <div className="edu-column">
+          {/* Education Column (Slide in from Left) */}
+          <motion.div
+            className="edu-column"
+            initial={{ opacity: 0, x: -70 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 1.25, ease: slowSmoothEase }}
+          >
             <h3 className="column-title">
               <GraduationCap className="title-icon" size={22} />
               Education Journey
@@ -86,12 +124,22 @@ const Education = () => {
 
             <div className="timeline">
               {education.map((edu, index) => (
-                <div key={index} className="timeline-item">
+                <motion.div
+                  key={index}
+                  className="timeline-item"
+                  initial={{ opacity: 0, y: 25 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: false }}
+                  transition={{ duration: 1.0, delay: index * 0.12, ease: slowSmoothEase }}
+                >
                   <div className="timeline-marker">
                     <span className="marker-dot"></span>
                   </div>
 
-                  <div className="timeline-card glass-panel">
+                  <motion.div
+                    className="timeline-card glass-panel"
+                    whileHover={{ y: -5, scale: 1.015, transition: { duration: 0.35, ease: slowSmoothEase } }}
+                  >
                     <div className="card-meta-row">
                       <span className="edu-duration">{edu.duration}</span>
                       <span className="edu-score-badge">{edu.score}</span>
@@ -99,14 +147,20 @@ const Education = () => {
                     <h4 className="edu-degree">{edu.degree}</h4>
                     <p className="edu-institution">{edu.institution}</p>
                     <span className="edu-highlight">{edu.highlight}</span>
-                  </div>
-                </div>
+                  </motion.div>
+                </motion.div>
               ))}
             </div>
-          </div>
+          </motion.div>
 
-          {/* Achievements Column */}
-          <div className="achieve-column">
+          {/* Achievements Column (Slide in from Right) */}
+          <motion.div
+            className="achieve-column"
+            initial={{ opacity: 0, x: 70 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: false, amount: 0.2 }}
+            transition={{ duration: 1.25, delay: 0.1, ease: slowSmoothEase }}
+          >
             <h3 className="column-title">
               <Award className="title-icon" size={22} />
               Honors & Certifications
@@ -114,7 +168,15 @@ const Education = () => {
 
             <div className="achievements-container glass-panel">
               {achievements.map((item, index) => (
-                <div key={index} className="achievement-card">
+                <motion.div
+                  key={index}
+                  className="achievement-card"
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: false }}
+                  transition={{ duration: 1.0, delay: index * 0.08, ease: slowSmoothEase }}
+                  whileHover={{ x: 5, transition: { duration: 0.25, ease: slowSmoothEase } }}
+                >
                   <div className="achievement-icon-box">
                     <CheckCircle size={16} />
                   </div>
@@ -125,10 +187,10 @@ const Education = () => {
                     </div>
                     <p className="achievement-detail">{item.detail}</p>
                   </div>
-                </div>
+                </motion.div>
               ))}
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

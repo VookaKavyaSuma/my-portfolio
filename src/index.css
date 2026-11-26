@@ -276,6 +276,11 @@ strong {
   transform: translateY(0);
 }
 
+.overflow-x-hidden {
+  overflow-x: hidden;
+  position: relative;
+}
+
 @media (max-width: 768px) {
   .section {
     padding: 4rem 0;

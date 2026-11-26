@@ -23,6 +23,7 @@ I am a third-year B.Tech student in Computer Science and Engineering at Anurag U
 
 ## 📂 Featured Projects
 * **OM — Our Mentor** *(JPMorgan Chase Code for Good 2026)* — An AI-guided digital mentorship platform built for the Barabari Collective NGO during JPMorgan Chase's Code for Good 2026 hackathon, enabling structured mentor-mentee collaboration and AI-assisted guidance.
+* **TransitOps — Smart Transport Operations Platform** — An enterprise-grade fleet management, intelligent trip dispatching, maintenance automation, and financial analytics platform built with Spring Boot 3, Spring Security 6 (JWT + RBAC), React 18, and MySQL 8. [GitHub](https://github.com/CodifyWithShravan/TransitOps-Smart-Transport-Operations-Platform)
 * **Smart Kirana — Store Management System** — A retail store management Progressive Web App (PWA) featuring automated wholesale bill OCR extraction using the Gemini Vision API and fast inventory lookup with PostgreSQL `pg_trgm` fuzzy search. [GitHub](https://github.com/VookaKavyaSuma/Smart-Kirana-General-Store-Management-)
 * **DoseBuddy** — A full-stack AI medication adherence and prescription reminder application with secure JWT authentication and AI-powered prescription assistance. [GitHub](https://github.com/VookaKavyaSuma/DoseBuddy) | [Live Demo](https://dose-buddy-frontend.vercel.app)
 * **Campus AI Hub** — An AI-powered campus assistant leveraging vector embeddings and Generative AI to help students quickly retrieve academic and campus information. [GitHub](https://github.com/VookaKavyaSuma/Campus-AI-Hub)

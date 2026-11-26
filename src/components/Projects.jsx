@@ -12,6 +12,14 @@ const projects = [
     note: "Built for Barabari Collective NGO"
   },
   {
+    title: "TransitOps — Smart Transport Operations Platform",
+    badge: "Enterprise Fleet & Operations",
+    badgeType: "primary",
+    description: "An enterprise fleet management, intelligent trip dispatching, maintenance automation, and financial analytics platform with atomic status lifecycles and role-based access control.",
+    tech: ["Java 21", "Spring Boot 3", "Spring Security 6", "React 18", "MySQL 8", "JWT", "RESTful APIs"],
+    github: "https://github.com/CodifyWithShravan/TransitOps-Smart-Transport-Operations-Platform"
+  },
+  {
     title: "Smart Kirana — Store Management System",
     badge: "PWA & Full-Stack System",
     badgeType: "primary",
